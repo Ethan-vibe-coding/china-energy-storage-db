@@ -1,0 +1,11 @@
+# 排除中间产物
+enrich_data.py
+merge_to_table.py
+data_*.json
+储能行业龙头企业总表.*
+test_screenshots/
+test_*.py
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
